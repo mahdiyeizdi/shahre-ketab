@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="./imgs/logo64.png" />
+  <link rel="stylesheet" href="./styles/css-reset.css" />
+  <link rel="stylesheet" href="./styles/styles.css" />
+  <link rel="stylesheet" href="styles/mobile-menu-styles.css" />
+  <link rel="stylesheet" href="./styles/media-query.css" />
+  <link rel="stylesheet" href="./styles/cart-styles.css">
+  <link rel="stylesheet" href="./fonts/font-awesome-4.7.0/css/font-awesome.min.css" />
+  <!-- swiper.js -->
+  <link rel="stylesheet" href="./libs/swiper/swiper-bundle.min.css" />
+  <!-- swiper.js -->
+
+  <title>شهرکتاب آنلاین | خرید کتاب، نوشت‌افزار و محصولات فرهنگی</title>
+</head>
+
+<body>
+  <header>
+    <div class="main-desktop-nav hidden-xs hidden-sm hidden-md">
+      <div class="upper-part">
+        <div class="right-side">
+          <a href="#" class="logo-link"><img class="desktop-menu-logo" src="./imgs/logo.png" alt="شهرکتاب" /></a>
+          <div class="search-container">
+            <a href="#"><span class="fa fa-search search-icon" aria-hidden="true"></span></a>
+            <input class="search-input" type="text" name="search-input" id="desktopSearchInput"
+              placeholder="جستجوی محصول" />
+          </div>
+        </div>
+        <div class="left-side">
+          <div class="shopping-container">
+            <img src="./imgs/shopping-cart (2).svg" alt="" class="shopping-icon" />
+          </div>
+          <div class="login-container">
+            <a href="#" class="login-text"> ورود / ثبت‌نام </a>
+          </div>
+        </div>
+      </div>
+      <div class="lower-part">
+        <nav class="menu">
+          <ul class="desktop-menu-ul">
+            <li class="desktop-menu-item main-item">
+              <i class="fa fa-bars bar-icon" aria-hidden="true"></i>
+              <a href="#" class="menu-item-link"> دسته‌بندی محصولات </a>
+              <ul class="sub-menu">
+                <li class="sub-menu-item">
+                  <a href="#" class="sub-menu-link"> کتاب عمومی </a>
+                </li>
+
+                <li class="sub-menu-item">
+                  <a href="#" class="sub-menu-link">
+                    کتاب&zwnj;های برگزیده
+                  </a>
+                </li>
+
+                <li class="sub-menu-item">
+                  <a href="#" class="sub-menu-link"> کمک&zwnj;درسی </a>
+                </li>
+
+                <li class="sub-menu-item">
+                  <a href="#" class="sub-menu-link"> کودک و نوجوان </a>
+                </li>
+
+                <li class="sub-menu-item">
+                  <a href="#" class="sub-menu-link"> بازی فکری </a>
+                </li>
+                <li class="sub-menu-item last-one">
+                  <a href="#" class="sub-menu-link"> زبان خارجی </a>
+                </li>
+              </ul>
+            </li>
+            <li class="desktop-menu-item">
+              <a href="#" class="menu-item-link"> لوازم تحریر </a>
+            </li>
+            <li class="desktop-menu-item">
+              <a href="#" class="menu-item-link"> کمک درسی </a>
+            </li>
+            <li class="desktop-menu-item">
+              <a href="#" class="menu-item-link"> کودک و نوجوان </a>
+            </li>
+            <li class="desktop-menu-item">
+              <a href="#" class="menu-item-link"> بازی فکری </a>
+            </li>
+            <li class="desktop-menu-item">
+              <a href="#" class="menu-item-link"> زبان خارجی </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <div class="main-mobile-nav hidden-xxl hidden-xl hidden-lg">
+      <div class="upper-part">
+        <i class="fa fa-bars bar-icon-mobile" aria-hidden="true"></i>
+
+        <a href="#" class="logo-link"><img class="desktop-menu-logo" src="./imgs/logo.png" alt="شهرکتاب" /></a>
+
+        <div class="shopping-container">
+          <img src="./imgs/shopping-cart (2).svg" alt="" class="shopping-icon" style="width: 15px; height: 15px" />
+        </div>
+      </div>
+
+      <div class="lower-part">
+        <div class="search-container">
+          <a href="#"><span class="fa fa-search search-icon" aria-hidden="true"></span></a>
+          <input class="search-input" type="text" name="search-input" id="searchInput" placeholder="جستجوی محصول" />
+        </div>
+      </div>
+    </div>
+    <div class="mobile-menu-container overlay hidden-lg hidden-xl">
+      <div class="mobile-menu">
+        <div class="mobile-menu-upper-part">
+          <div class="close-btn-container">
+            <div class="close-btn-circle">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#25408F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-x preview-icon">
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </div>
+          </div>
+          <div class="mobile-menu-logo-container">
+            <a href="#" class="menu-logo-link"><img src="./imgs/logo.png" alt="شهر کتاب" class="mobile-menu-logo" />
+            </a>
+          </div>
+          <div class="menu-item">
+            <div class="right-side-mobile-menu">
+              <div class="icon-circle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="#25408F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-library-big preview-icon width-17px">
+                  <rect width="8" height="18" x="3" y="3" rx="1" />
+                  <path d="M7 3v18" />
+                  <path
+                    d="M20.4 18.9c.2.5-.1 1.1-.6 1.3l-1.9.7c-.5.2-1.1-.1-1.3-.6L11.1 5.1c-.2-.5.1-1.1.6-1.3l1.9-.7c.5-.2 1.1.1 1.3.6Z" />
+                </svg>
+              </div>
+              <a href="#" class="menu-text-link">کتاب عمومی</a>
+            </div>
+            <div class="left-side-mobile-menu">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#25408F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-chevron-left preview-icon">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="right-side-mobile-menu">
+              <div class="icon-circle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="#25408F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-star preview-icon width-17px">
+                  <path
+                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+                </svg>
+              </div>
+              <a href="#" class="menu-text-link">کتاب های برگزیده</a>
+            </div>
+            <div class="left-side-mobile-menu">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#25408F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-chevron-left preview-icon">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="right-side-mobile-menu">
+              <div class="icon-circle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="#25408F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-graduation-cap preview-icon width-17px">
+                  <path
+                    d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+                  <path d="M22 10v6" />
+                  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                </svg>
+              </div>
+              <a href="#" class="menu-text-link">کمک درسی</a>
+            </div>
+            <div class="left-side-mobile-menu">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#25408F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-chevron-left preview-icon">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="right-side-mobile-menu">
+              <div class="icon-circle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="#25408F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-baby preview-icon width-17px">
+                  <path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" />
+                  <path d="M15 12h.01" />
+                  <path
+                    d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" />
+                  <path d="M9 12h.01" />
+                </svg>
+              </div>
+              <a href="#" class="menu-text-link">کودک و نوجوان</a>
+            </div>
+            <div class="left-side-mobile-menu">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#25408F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-chevron-left preview-icon">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="right-side-mobile-menu">
+              <div class="icon-circle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="#25408F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-puzzle preview-icon width-17px">
+                  <path
+                    d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z" />
+                </svg>
+              </div>
+              <a href="#" class="menu-text-link">بازی فکری</a>
+            </div>
+            <div class="left-side-mobile-menu">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#25408F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-chevron-left preview-icon">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="right-side-mobile-menu">
+              <div class="icon-circle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="#25408f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-languages preview-icon">
+                  <path d="m5 8 6 6" />
+                  <path d="m4 14 6-6 2-3" />
+                  <path d="M2 5h12" />
+                  <path d="M7 2h1" />
+                  <path d="m22 22-5-10-5 10" />
+                  <path d="M14 18h6" />
+                </svg>
+              </div>
+              <a href="#" class="menu-text-link">زبان خارجی</a>
+            </div>
+            <div class="left-side-mobile-menu">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#25408F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-chevron-left preview-icon">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="mobile-menu-lower-part">
+          <div class="lower-menu-part">
+            <div class="icon-circle night-btn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#25408F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-moon-star preview-icon width-17px">
+                <path d="M18 5h4" />
+                <path d="M20 3v4" />
+                <path
+                  d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ================= سبد خرید ================= -->
+    <div class="cart-container cart-overlay">
+      <div class="cart-panel">
+        <div class="cart-upper-part">
+          <div class="cart-close-btn-container">
+            <div class="cart-close-btn-circle">
+              <img src="./imgs/x-black.svg" alt="X" class="close">
+              </svg>
+            </div>
+          </div>
+          <div class="upper-part-basket">
+            <div class="cart-title">سبد خرید <span class="total-amount">0 کالا</span></div>
+
+          </div>
+
+          <div class="basket-product-container">
+            <!-- اگر سبد خالی بود👇 -->
+            <img src="./imgs/empty-basket-image.png" alt="سبد خالی" class="basket-empty-state">
+            <!-- اگر سبد خالی بود👆 -->
+            <ul class="basket-product-card-ul hidden-display"></ul>
+
+
+
+          </div>
+          <div class="basket-footer hidden-display">
+            <div class="total-product-prices">
+              <div class="text">جمع کالاها</div>
+              <div class="price">120,000 تومان</div>
+            </div>
+            <div class="tax">
+              <div class="text">مالیات</div>
+              <div class="price">20,000 تومان</div>
+            </div>
+            <div class="have-to-pay">
+              <div class="text">مبلغ قابل پرداخت</div>
+              <div class="price">140,000 تومان</div>
+            </div>
+
+            <div class="continue-paying-container">
+              <div class="continue-paying-btn">ادامه فرآیند خرید</div>
+            </div>
+          </div>
+
+
+
+        </div>
+      </div>
+    </div>
+    <!-- ================= پایان سبد خرید ================= -->
+  </header>
+
+  <div class="under-menu-container">
+    <div class="main-container">
+      <div class="banner-image-container main-homepage-margins">
+        <img class="banner-image" src="./imgs/banner.webp" alt="خرید کتاب" width="2000" height="670" />
+      </div>
+      <div class="book-section main-homepage-margins">
+        <div class="title">کتاب های برگزیده</div>
+        <div class="card-wrapper">
+          <div class="card-slider swiper">
+            <ul class="card-list swiper-wrapper" id="cardList1"></ul>
+          </div>
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-prev hidden-xs hidden-sm hidden-md"></div>
+          <div class="swiper-button-next hidden-xs hidden-sm hidden-md"></div>
+        </div>
+      </div>
+      <div class="banner-image-container main-homepage-margins">
+        <img class="banner-image" src="./imgs/بنر جوایز ادبی.webp" alt="خرید کتاب" width="2000" height="670" />
+      </div>
+      <div class="book-section main-homepage-margins">
+        <div class="title">تازه‌های ادبیات داستانی</div>
+        <div class="card-wrapper">
+          <div class="card-slider swiper">
+            <ul class="card-list swiper-wrapper" id="cardList2"></ul>
+          </div>
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-prev hidden-xs hidden-sm hidden-md"></div>
+          <div class="swiper-button-next hidden-xs hidden-sm hidden-md"></div>
+        </div>
+      </div>
+
+
+    </div>
+    <footer>
+      <div class="up">
+        <a href="#" class="khabar-name">خبرنامه</a>
+        <p class="join-us-text">به خبرنامه ما بپیوندید از طریق باکس زیر</p>
+        <div class="entering-email">
+          <input class="email-input" type="email" name="emailInput" id="emailInput"
+            placeholder="ایمیل خود را وارد کنید" />
+          <button class="submit-btn" type="submit">عضویت</button>
+        </div>
+      </div>
+      <div class="mid">
+        <div class="mid-part-divider">
+          <p class="title">شهرکتاب آنلاین</p>
+          <a href="#" class="footer-links">درباره ما</a>
+          <a href="#" class="footer-links">راهنمای خرید و ارسال</a>
+          <a href="#" class="footer-links">قوانین و مقررات</a>
+          <a href="#" class="footer-links">فروش سازمانی، کارت هدیه</a>
+        </div>
+        <div class="mid-part-divider">
+          <p class="title">پشتیبانی</p>
+          <a href="#" class="footer-links">تماس با ما</a>
+          <p class="footer-text">
+            روزهای کاری از ساعت 9 تا 17 پاسخ‌گوی شما هستیم
+          </p>
+          <p class="footer-text">02192001408</p>
+        </div>
+        <div class="mid-part-divider">
+          <p class="title">آدرس</p>
+          <p class="footer-text">
+            تهران، خیابان دکتر شریعتی، بالاتر از مطهری، نبش کوچه کلاته
+          </p>
+        </div>
+      </div>
+      <div class="down">
+        <a href="#" class="programmer-name">powered by MahdiyeIzadi</a>
+        <img src="./imgs/download.svg" alt="شهرکتاب" class="footer-logo-image" />
+        <a href="#"><img src="./imgs/etemad.png" alt="نماد اعتماد" class="etemad-image" /></a>
+      </div>
+    </footer>
+  </div>
+  <!-- swiper.js -->
+  <script src="./libs/swiper/swiper-bundle.min.js"></script>
+
+  <script src="./app/script.js"></script>
+  <!-- swiper.js -->
+</body>
+
+</html>

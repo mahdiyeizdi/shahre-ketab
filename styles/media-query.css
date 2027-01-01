@@ -1,0 +1,164 @@
+/* X-Small (xs): less than 576px */
+@media (max-width: 575.98px) {
+  .hidden-xs {
+    display: none !important;
+  }
+
+  body .under-menu-container .main-container {
+    width: 95%;
+  }
+
+  /* body .under-menu-container .main-container .book-section .product-card{
+        width: calc(50% - 20px);
+    } */
+  body .under-menu-container footer .up .entering-email .email-input {
+    width: 180px;
+  }
+
+  .stars {
+    font-size: 9px;
+  }
+
+  .transparence-layer {
+    top: 24%;
+  }
+}
+
+/* Small (sm): 576px to 767px */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .hidden-sm {
+    display: none !important;
+  }
+
+  body .under-menu-container .main-container {
+    width: 95%;
+  }
+
+  body .under-menu-container footer .up .entering-email .email-input {
+    width: 180px;
+  }
+
+  .stars {
+    font-size: 10px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 647.49px) {
+  .transparence-layer {
+    top: 14%;
+  }
+}
+
+@media (min-width: 647.5px) and (max-width: 1400px) {
+  .transparence-layer {
+    top: 17%;
+  }
+}
+
+/* body .under-menu-container .main-container .book-section .product-card{
+        width: calc(50% - 20px);
+    } */
+
+/* Medium (md): 768px to 991px */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .hidden-md {
+    display: none !important;
+  }
+
+  body .under-menu-container .main-container {
+    width: 93%;
+  }
+
+  body .under-menu-container footer .up .entering-email .email-input {
+    width: 230px;
+  }
+
+  .stars {
+    font-size: 10px;
+  }
+}
+
+/* body .under-menu-container .main-container .book-section .product-card{
+        width: calc(33% - 20px);
+    } */
+
+/* Large (lg): 992px to 1199px */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .hidden-lg {
+    display: none;
+  }
+
+  header .main-desktop-nav .upper-part .right-side {
+    width: 75%;
+  }
+
+  body .under-menu-container .main-container {
+    width: 92%;
+  }
+
+  body .under-menu-container footer .up .entering-email .email-input {
+    width: 250px;
+  }
+
+  .stars {
+    font-size: 10.5px;
+  }
+}
+
+/* body .under-menu-container .main-container .book-section .product-card{
+        width: calc(33% - 20px);
+    } */
+
+/* Extra Large (xl): 1200px to 1399px */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .hidden-xl {
+    display: none;
+  }
+
+  header .main-desktop-nav .upper-part .right-side {
+    width: 77%;
+  }
+
+  body .under-menu-container .main-container {
+    width: 90%;
+  }
+
+  body .under-menu-container footer .up .entering-email .email-input {
+    width: 250px;
+  }
+
+  .stars {
+    font-size: 11px;
+  }
+}
+
+/* body .under-menu-container .main-container .book-section .product-card{
+        width: calc(100% / 4 - 20px);
+    } */
+
+/* Extra Extra Large (xxl): 1400px and up */
+@media (min-width: 1400px) {
+  .hidden-xxl {
+    display: none;
+  }
+
+  header .main-desktop-nav .upper-part .right-side {
+    width: 80%;
+  }
+
+  body .under-menu-container .main-container {
+    width: 88%;
+  }
+
+  body .under-menu-container footer .up .entering-email .email-input {
+    width: 300px;
+  }
+
+  .stars {
+    font-size: 12px;
+  }
+}
+
+/* body .under-menu-container .main-container .book-section .product-card{
+        width: calc(100% / 4 - 20px);
+    } */
